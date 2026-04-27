@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/ExamenII/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.3\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\ExamenII.dir\\main.cpp.obj -c C:\\ExamenII\\main.cpp",
+  "file": "C:/ExamenII/main.cpp",
+  "output": "C:/ExamenII/cmake-build-debug/CMakeFiles/ExamenII.dir/main.cpp.obj"
+}
+]

@@ -1,0 +1,3 @@
+C:/ExamenII/cmake-build-debug/CMakeFiles/ExamenII.dir
+C:/ExamenII/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/ExamenII/cmake-build-debug/CMakeFiles/rebuild_cache.dir
